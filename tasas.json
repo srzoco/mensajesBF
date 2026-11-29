@@ -1,18 +1,18 @@
 {
- "revisado": "2026-11-28T12:15:09+00:00",
- "binance": 1100.6667,
+ "revisado": "2026-11-29T12:15:07+00:00",
+ "binance": 1096.3333,
  "binancePrecios": [
   1110.0,
-  1096.0,
-  1096.0
+  1091.0,
+  1088.0
  ],
- "binanceActualizado": "2026-11-28T12:15:09+00:00",
+ "binanceActualizado": "2026-11-29T12:15:07+00:00",
  "bcv": 926.3592,
  "fuenteBcv": "ve.dolarapi.com",
- "bcvActualizado": "2026-11-28T12:15:09+00:00",
- "factor": 0.594082,
+ "bcvActualizado": "2026-11-29T12:15:07+00:00",
+ "factor": 0.591743,
  "descuento": 38,
- "actualizado": "2026-11-28T12:15:09+00:00",
+ "actualizado": "2026-11-29T12:15:07+00:00",
  "manual": false,
  "error": null,
  "binanceAnuncios": [
@@ -22,40 +22,40 @@
    "promocionado": false
   },
   {
-   "precio": 1096.0,
-   "anunciante": "azulexchange",
+   "precio": 1091.0,
+   "anunciante": "KaterinaB_76",
    "promocionado": false
   },
   {
-   "precio": 1096.0,
-   "anunciante": "TH3K1NGP2P",
+   "precio": 1088.0,
+   "anunciante": "Ansamen",
    "promocionado": false
   },
   {
-   "precio": 1096.0,
-   "anunciante": "NewTrade",
+   "precio": 1087.505,
+   "anunciante": "P2P_ACRE",
    "promocionado": false
   },
   {
-   "precio": 1096.0,
-   "anunciante": "Peallo88",
+   "precio": 1087.0,
+   "anunciante": "永不放棄",
    "promocionado": false
   },
   {
-   "precio": 1096.0,
-   "anunciante": "zoecambios_21",
+   "precio": 1086.7,
+   "anunciante": "agaarte",
    "promocionado": false
   },
   {
-   "precio": 1095.735,
-   "anunciante": "NORTH-CAPITAL",
+   "precio": 1086.6,
+   "anunciante": "漢-Kapo",
    "promocionado": false
   },
   {
-   "precio": 1095.5,
-   "anunciante": "-AMATERATSU-",
+   "precio": 1086.55,
+   "anunciante": "NitroClash",
    "promocionado": false
   }
  ],
- "fecha": "2026-11-28"
+ "fecha": "2026-11-29"
 }
