@@ -1,18 +1,18 @@
 {
- "revisado": "2026-11-29T12:15:07+00:00",
- "binance": 1096.3333,
+ "revisado": "2026-11-30T12:15:08+00:00",
+ "binance": 1094.6667,
  "binancePrecios": [
   1110.0,
   1091.0,
-  1088.0
+  1083.0
  ],
- "binanceActualizado": "2026-11-29T12:15:07+00:00",
- "bcv": 926.3592,
+ "binanceActualizado": "2026-11-30T12:15:08+00:00",
+ "bcv": 928.5454,
  "fuenteBcv": "ve.dolarapi.com",
- "bcvActualizado": "2026-11-29T12:15:07+00:00",
- "factor": 0.591743,
- "descuento": 38,
- "actualizado": "2026-11-29T12:15:07+00:00",
+ "bcvActualizado": "2026-11-30T12:15:08+00:00",
+ "factor": 0.589452,
+ "descuento": 39,
+ "actualizado": "2026-11-30T12:15:08+00:00",
  "manual": false,
  "error": null,
  "binanceAnuncios": [
@@ -27,35 +27,35 @@
    "promocionado": false
   },
   {
-   "precio": 1088.0,
-   "anunciante": "Ansamen",
+   "precio": 1083.0,
+   "anunciante": "GUBMEN",
    "promocionado": false
   },
   {
-   "precio": 1087.505,
-   "anunciante": "P2P_ACRE",
+   "precio": 1080.0,
+   "anunciante": "COM_AMERICAN_ONE_LLC",
    "promocionado": false
   },
   {
-   "precio": 1087.0,
-   "anunciante": "永不放棄",
+   "precio": 1080.0,
+   "anunciante": "MultiNJ",
    "promocionado": false
   },
   {
-   "precio": 1086.7,
-   "anunciante": "agaarte",
+   "precio": 1076.8,
+   "anunciante": "LadyCapitalP2P",
    "promocionado": false
   },
   {
-   "precio": 1086.6,
-   "anunciante": "漢-Kapo",
+   "precio": 1076.31,
+   "anunciante": "JOLC",
    "promocionado": false
   },
   {
-   "precio": 1086.55,
-   "anunciante": "NitroClash",
+   "precio": 1076.3,
+   "anunciante": "SureXchanges",
    "promocionado": false
   }
  ],
- "fecha": "2026-11-29"
+ "fecha": "2026-11-30"
 }
