@@ -1,61 +1,61 @@
 {
- "revisado": "2026-11-30T12:15:08+00:00",
- "binance": 1094.6667,
+ "revisado": "2026-12-01T12:15:12+00:00",
+ "binance": 1074.3333,
  "binancePrecios": [
-  1110.0,
   1091.0,
-  1083.0
+  1071.0,
+  1061.0
  ],
- "binanceActualizado": "2026-11-30T12:15:08+00:00",
- "bcv": 928.5454,
+ "binanceActualizado": "2026-12-01T12:15:12+00:00",
+ "bcv": 930.0032,
  "fuenteBcv": "ve.dolarapi.com",
- "bcvActualizado": "2026-11-30T12:15:08+00:00",
- "factor": 0.589452,
- "descuento": 39,
- "actualizado": "2026-11-30T12:15:08+00:00",
+ "bcvActualizado": "2026-12-01T12:15:12+00:00",
+ "factor": 0.577597,
+ "descuento": 40,
+ "actualizado": "2026-12-01T12:15:12+00:00",
  "manual": false,
  "error": null,
  "binanceAnuncios": [
-  {
-   "precio": 1110.0,
-   "anunciante": "CAMBIOBEMOVIL",
-   "promocionado": false
-  },
   {
    "precio": 1091.0,
    "anunciante": "KaterinaB_76",
    "promocionado": false
   },
   {
-   "precio": 1083.0,
-   "anunciante": "GUBMEN",
+   "precio": 1071.0,
+   "anunciante": "fabirm30",
    "promocionado": false
   },
   {
-   "precio": 1080.0,
-   "anunciante": "COM_AMERICAN_ONE_LLC",
+   "precio": 1061.0,
+   "anunciante": "SneiderCrypt",
    "promocionado": false
   },
   {
-   "precio": 1080.0,
-   "anunciante": "MultiNJ",
+   "precio": 1060.0,
+   "anunciante": "LechugaExpress",
    "promocionado": false
   },
   {
-   "precio": 1076.8,
-   "anunciante": "LadyCapitalP2P",
+   "precio": 1059.3,
+   "anunciante": "GR_SS",
    "promocionado": false
   },
   {
-   "precio": 1076.31,
-   "anunciante": "JOLC",
+   "precio": 1059.1,
+   "anunciante": "FUERZA_ELITE",
    "promocionado": false
   },
   {
-   "precio": 1076.3,
-   "anunciante": "SureXchanges",
+   "precio": 1059.001,
+   "anunciante": "F_A_I_R---T_E_A_M",
+   "promocionado": false
+  },
+  {
+   "precio": 1059.0,
+   "anunciante": "-TSxRV-",
    "promocionado": false
   }
  ],
- "fecha": "2026-11-30"
+ "fecha": "2026-12-01"
 }
