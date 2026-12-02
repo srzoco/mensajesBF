@@ -1,21 +1,26 @@
 {
- "revisado": "2026-12-01T12:15:12+00:00",
- "binance": 1074.3333,
+ "revisado": "2026-12-02T10:45:25+00:00",
+ "binance": 1084.6667,
  "binancePrecios": [
+  1092.0,
   1091.0,
-  1071.0,
-  1061.0
+  1071.0
  ],
- "binanceActualizado": "2026-12-01T12:15:12+00:00",
- "bcv": 930.0032,
+ "binanceActualizado": "2026-12-02T10:45:25+00:00",
+ "bcv": 932.0864,
  "fuenteBcv": "ve.dolarapi.com",
- "bcvActualizado": "2026-12-01T12:15:12+00:00",
- "factor": 0.577597,
- "descuento": 40,
- "actualizado": "2026-12-01T12:15:12+00:00",
+ "bcvActualizado": "2026-12-02T10:45:25+00:00",
+ "factor": 0.581849,
+ "descuento": 39,
+ "actualizado": "2026-12-02T10:45:25+00:00",
  "manual": false,
  "error": null,
  "binanceAnuncios": [
+  {
+   "precio": 1092.0,
+   "anunciante": "Tecnomaker",
+   "promocionado": false
+  },
   {
    "precio": 1091.0,
    "anunciante": "KaterinaB_76",
@@ -27,35 +32,30 @@
    "promocionado": false
   },
   {
-   "precio": 1061.0,
-   "anunciante": "SneiderCrypt",
+   "precio": 1070.0,
+   "anunciante": "P2P-1d0587mc",
    "promocionado": false
   },
   {
-   "precio": 1060.0,
-   "anunciante": "LechugaExpress",
+   "precio": 1068.001,
+   "anunciante": "Ducati86",
    "promocionado": false
   },
   {
-   "precio": 1059.3,
-   "anunciante": "GR_SS",
+   "precio": 1068.0,
+   "anunciante": "Oriana Prada",
    "promocionado": false
   },
   {
-   "precio": 1059.1,
-   "anunciante": "FUERZA_ELITE",
+   "precio": 1066.1,
+   "anunciante": "诚信支付",
    "promocionado": false
   },
   {
-   "precio": 1059.001,
-   "anunciante": "F_A_I_R---T_E_A_M",
-   "promocionado": false
-  },
-  {
-   "precio": 1059.0,
-   "anunciante": "-TSxRV-",
+   "precio": 1066.1,
+   "anunciante": "User-95450",
    "promocionado": false
   }
  ],
- "fecha": "2026-12-01"
+ "fecha": "2026-12-02"
 }
