@@ -1,61 +1,61 @@
 {
- "revisado": "2026-12-03T12:15:08+00:00",
- "binance": 1080.0333,
+ "revisado": "2026-12-04T12:15:09+00:00",
+ "binance": 1091.3357,
  "binancePrecios": [
-  1084.0,
-  1078.1,
-  1078.0
+  1100.0,
+  1088.0,
+  1086.007
  ],
- "binanceActualizado": "2026-12-03T12:15:08+00:00",
- "bcv": 934.2954,
+ "binanceActualizado": "2026-12-04T12:15:09+00:00",
+ "bcv": 935.4819,
  "fuenteBcv": "ve.dolarapi.com",
- "bcvActualizado": "2026-12-03T12:15:08+00:00",
- "factor": 0.577993,
- "descuento": 40,
- "actualizado": "2026-12-03T12:15:08+00:00",
+ "bcvActualizado": "2026-12-04T12:15:09+00:00",
+ "factor": 0.583301,
+ "descuento": 39,
+ "actualizado": "2026-12-04T12:15:09+00:00",
  "manual": false,
  "error": null,
  "binanceAnuncios": [
   {
-   "precio": 1084.0,
-   "anunciante": "CambiosElorzaVen",
+   "precio": 1100.0,
+   "anunciante": "CAMBIOBEMOVIL",
    "promocionado": false
   },
   {
-   "precio": 1078.1,
-   "anunciante": "贝HarveySpecter贝",
+   "precio": 1088.0,
+   "anunciante": "TheOchoa",
    "promocionado": false
   },
   {
-   "precio": 1078.0,
-   "anunciante": "贝DonnaPaulsen贝",
+   "precio": 1086.007,
+   "anunciante": "蛋糕是个谎言",
    "promocionado": false
   },
   {
-   "precio": 1078.0,
-   "anunciante": "pili",
+   "precio": 1086.006,
+   "anunciante": "CriptoseguroAyM",
    "promocionado": false
   },
   {
-   "precio": 1077.9,
-   "anunciante": "BlackVaultt",
+   "precio": 1086.001,
+   "anunciante": "你就变得更强",
    "promocionado": false
   },
   {
-   "precio": 1077.2,
-   "anunciante": "EduardoNalim38",
+   "precio": 1086.0,
+   "anunciante": "安全与信任",
    "promocionado": false
   },
   {
-   "precio": 1077.03,
-   "anunciante": "FlashCambiosX",
+   "precio": 1085.0,
+   "anunciante": "yunexpress",
    "promocionado": false
   },
   {
-   "precio": 1077.01,
-   "anunciante": "AndradeGasconTITULAR",
+   "precio": 1085.0,
+   "anunciante": "MULTICAMBIOS2020",
    "promocionado": false
   }
  ],
- "fecha": "2026-12-03"
+ "fecha": "2026-12-04"
 }
