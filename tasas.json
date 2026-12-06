@@ -1,61 +1,61 @@
 {
- "revisado": "2026-12-05T12:15:06+00:00",
- "binance": 1103.3337,
+ "revisado": "2026-12-06T12:15:07+00:00",
+ "binance": 1090.3,
  "binancePrecios": [
-  1110.0,
-  1100.001,
-  1100.0
+  1094.0,
+  1088.9,
+  1088.0
  ],
- "binanceActualizado": "2026-12-05T12:15:06+00:00",
+ "binanceActualizado": "2026-12-06T12:15:07+00:00",
  "bcv": 935.4819,
  "fuenteBcv": "ve.dolarapi.com",
- "bcvActualizado": "2026-12-05T12:15:06+00:00",
- "factor": 0.589714,
+ "bcvActualizado": "2026-12-06T12:15:07+00:00",
+ "factor": 0.582748,
  "descuento": 39,
- "actualizado": "2026-12-05T12:15:06+00:00",
+ "actualizado": "2026-12-06T12:15:07+00:00",
  "manual": false,
  "error": null,
  "binanceAnuncios": [
   {
-   "precio": 1110.0,
-   "anunciante": "CAMBIOBEMOVIL",
+   "precio": 1094.0,
+   "anunciante": "IntiWatana",
    "promocionado": false
   },
   {
-   "precio": 1100.001,
-   "anunciante": "CriptoseguroAyM",
+   "precio": 1088.9,
+   "anunciante": "Deiby oliveros ",
    "promocionado": false
   },
   {
-   "precio": 1100.0,
-   "anunciante": "BlackVaultt",
+   "precio": 1088.0,
+   "anunciante": "WillyWonka-",
    "promocionado": false
   },
   {
-   "precio": 1100.0,
-   "anunciante": "Rufus542",
+   "precio": 1088.0,
+   "anunciante": "TheRainter",
    "promocionado": false
   },
   {
-   "precio": 1099.1,
-   "anunciante": "TrustyRetriever",
+   "precio": 1087.0,
+   "anunciante": "Cp2pc",
    "promocionado": false
   },
   {
-   "precio": 1098.0,
-   "anunciante": "EleguaOshun",
+   "precio": 1087.0,
+   "anunciante": "HORUS",
    "promocionado": false
   },
   {
-   "precio": 1098.0,
-   "anunciante": "-TSxRV-",
+   "precio": 1086.71,
+   "anunciante": "Tavo_Exchange",
    "promocionado": false
   },
   {
-   "precio": 1098.0,
-   "anunciante": "EduardoNalim38",
+   "precio": 1086.65,
+   "anunciante": "EverCryptoUSDT ",
    "promocionado": false
   }
  ],
- "fecha": "2026-12-05"
+ "fecha": "2026-12-06"
 }
