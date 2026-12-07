@@ -1,61 +1,61 @@
 {
- "revisado": "2026-12-06T12:15:07+00:00",
- "binance": 1090.3,
+ "revisado": "2026-12-07T12:15:13+00:00",
+ "binance": 1083.47,
  "binancePrecios": [
-  1094.0,
-  1088.9,
-  1088.0
+  1085.0,
+  1082.71,
+  1082.7
  ],
- "binanceActualizado": "2026-12-06T12:15:07+00:00",
- "bcv": 935.4819,
+ "binanceActualizado": "2026-12-07T12:15:13+00:00",
+ "bcv": 936.3518,
  "fuenteBcv": "ve.dolarapi.com",
- "bcvActualizado": "2026-12-06T12:15:07+00:00",
- "factor": 0.582748,
- "descuento": 39,
- "actualizado": "2026-12-06T12:15:07+00:00",
+ "bcvActualizado": "2026-12-07T12:15:13+00:00",
+ "factor": 0.578559,
+ "descuento": 40,
+ "actualizado": "2026-12-07T12:15:13+00:00",
  "manual": false,
  "error": null,
  "binanceAnuncios": [
   {
-   "precio": 1094.0,
-   "anunciante": "IntiWatana",
+   "precio": 1085.0,
+   "anunciante": "EleguaOshun",
    "promocionado": false
   },
   {
-   "precio": 1088.9,
-   "anunciante": "Deiby oliveros ",
+   "precio": 1082.71,
+   "anunciante": "FERRARI_F40",
    "promocionado": false
   },
   {
-   "precio": 1088.0,
-   "anunciante": "WillyWonka-",
+   "precio": 1082.7,
+   "anunciante": "Jin-Woo-Sung",
    "promocionado": false
   },
   {
-   "precio": 1088.0,
-   "anunciante": "TheRainter",
+   "precio": 1082.6,
+   "anunciante": "Gatsby_24",
    "promocionado": false
   },
   {
-   "precio": 1087.0,
-   "anunciante": "Cp2pc",
+   "precio": 1082.5,
+   "anunciante": "Seungmin06",
    "promocionado": false
   },
   {
-   "precio": 1087.0,
-   "anunciante": "HORUS",
+   "precio": 1082.2,
+   "anunciante": "MentalStagnums",
    "promocionado": false
   },
   {
-   "precio": 1086.71,
-   "anunciante": "Tavo_Exchange",
+   "precio": 1082.12,
+   "anunciante": "tecnosonse",
    "promocionado": false
   },
   {
-   "precio": 1086.65,
-   "anunciante": "EverCryptoUSDT ",
+   "precio": 1082.0,
+   "anunciante": "Cachy13Usdt",
    "promocionado": false
   }
  ],
- "fecha": "2026-12-06"
+ "fecha": "2026-12-07"
 }
