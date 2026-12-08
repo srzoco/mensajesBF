@@ -1,61 +1,61 @@
 {
- "revisado": "2026-12-07T12:15:13+00:00",
- "binance": 1083.47,
+ "revisado": "2026-12-08T12:15:11+00:00",
+ "binance": 1093.6667,
  "binancePrecios": [
-  1085.0,
-  1082.71,
-  1082.7
+  1094.0,
+  1094.0,
+  1093.0
  ],
- "binanceActualizado": "2026-12-07T12:15:13+00:00",
- "bcv": 936.3518,
+ "binanceActualizado": "2026-12-08T12:15:11+00:00",
+ "bcv": 936.9604,
  "fuenteBcv": "ve.dolarapi.com",
- "bcvActualizado": "2026-12-07T12:15:13+00:00",
- "factor": 0.578559,
- "descuento": 40,
- "actualizado": "2026-12-07T12:15:13+00:00",
+ "bcvActualizado": "2026-12-08T12:15:11+00:00",
+ "factor": 0.583625,
+ "descuento": 39,
+ "actualizado": "2026-12-08T12:15:11+00:00",
  "manual": false,
  "error": null,
  "binanceAnuncios": [
   {
-   "precio": 1085.0,
-   "anunciante": "EleguaOshun",
+   "precio": 1094.0,
+   "anunciante": "P2P-d40c8dju",
    "promocionado": false
   },
   {
-   "precio": 1082.71,
-   "anunciante": "FERRARI_F40",
+   "precio": 1094.0,
+   "anunciante": "MGT9",
    "promocionado": false
   },
   {
-   "precio": 1082.7,
-   "anunciante": "Jin-Woo-Sung",
+   "precio": 1093.0,
+   "anunciante": "人民币FERMICON人民币",
    "promocionado": false
   },
   {
-   "precio": 1082.6,
-   "anunciante": "Gatsby_24",
+   "precio": 1092.0,
+   "anunciante": "Luishein",
    "promocionado": false
   },
   {
-   "precio": 1082.5,
-   "anunciante": "Seungmin06",
+   "precio": 1091.01,
+   "anunciante": "你就变得更强",
    "promocionado": false
   },
   {
-   "precio": 1082.2,
-   "anunciante": "MentalStagnums",
+   "precio": 1091.0,
+   "anunciante": "-TSxRV-",
    "promocionado": false
   },
   {
-   "precio": 1082.12,
-   "anunciante": "tecnosonse",
+   "precio": 1091.0,
+   "anunciante": "CAMBIOS-BENDECIDOS",
    "promocionado": false
   },
   {
-   "precio": 1082.0,
-   "anunciante": "Cachy13Usdt",
+   "precio": 1090.3,
+   "anunciante": "诚信支付",
    "promocionado": false
   }
  ],
- "fecha": "2026-12-07"
+ "fecha": "2026-12-08"
 }
