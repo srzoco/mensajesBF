@@ -1,61 +1,61 @@
 {
- "revisado": "2026-12-08T12:15:11+00:00",
- "binance": 1093.6667,
+ "revisado": "2026-12-09T12:15:13+00:00",
+ "binance": 1100.667,
  "binancePrecios": [
-  1094.0,
-  1094.0,
-  1093.0
+  1101.001,
+  1101.0,
+  1100.0
  ],
- "binanceActualizado": "2026-12-08T12:15:11+00:00",
- "bcv": 936.9604,
+ "binanceActualizado": "2026-12-09T12:15:13+00:00",
+ "bcv": 937.3539,
  "fuenteBcv": "ve.dolarapi.com",
- "bcvActualizado": "2026-12-08T12:15:11+00:00",
- "factor": 0.583625,
+ "bcvActualizado": "2026-12-09T12:15:13+00:00",
+ "factor": 0.587114,
  "descuento": 39,
- "actualizado": "2026-12-08T12:15:11+00:00",
+ "actualizado": "2026-12-09T12:15:13+00:00",
  "manual": false,
  "error": null,
  "binanceAnuncios": [
   {
-   "precio": 1094.0,
-   "anunciante": "P2P-d40c8dju",
+   "precio": 1101.001,
+   "anunciante": "Amaev_cripto",
    "promocionado": false
   },
   {
-   "precio": 1094.0,
-   "anunciante": "MGT9",
+   "precio": 1101.0,
+   "anunciante": "-Akopan-",
    "promocionado": false
   },
   {
-   "precio": 1093.0,
-   "anunciante": "人民币FERMICON人民币",
+   "precio": 1100.0,
+   "anunciante": "TelecambioVE",
    "promocionado": false
   },
   {
-   "precio": 1092.0,
-   "anunciante": "Luishein",
+   "precio": 1100.0,
+   "anunciante": "EleguaOshun",
    "promocionado": false
   },
   {
-   "precio": 1091.01,
-   "anunciante": "你就变得更强",
+   "precio": 1100.0,
+   "anunciante": "贝HarveySpecter贝",
    "promocionado": false
   },
   {
-   "precio": 1091.0,
-   "anunciante": "-TSxRV-",
+   "precio": 1099.4,
+   "anunciante": "LuxuryBusiness",
    "promocionado": false
   },
   {
-   "precio": 1091.0,
-   "anunciante": "CAMBIOS-BENDECIDOS",
+   "precio": 1099.2,
+   "anunciante": "MultiCambios_RR",
    "promocionado": false
   },
   {
-   "precio": 1090.3,
-   "anunciante": "诚信支付",
+   "precio": 1099.1,
+   "anunciante": "ENVIO-COMPROBANTE",
    "promocionado": false
   }
  ],
- "fecha": "2026-12-08"
+ "fecha": "2026-12-09"
 }
