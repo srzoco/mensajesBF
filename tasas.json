@@ -1,18 +1,18 @@
 {
- "revisado": "2026-12-10T12:15:13+00:00",
- "binance": 1108.3667,
+ "revisado": "2026-12-10T18:05:13+00:00",
+ "binance": 1108.6667,
  "binancePrecios": [
   1110.0,
-  1107.6,
-  1107.5
+  1109.0,
+  1107.0
  ],
- "binanceActualizado": "2026-12-10T12:15:13+00:00",
+ "binanceActualizado": "2026-12-10T18:05:13+00:00",
  "bcv": 938.4037,
  "fuenteBcv": "ve.dolarapi.com",
- "bcvActualizado": "2026-12-10T12:15:13+00:00",
- "factor": 0.59056,
+ "bcvActualizado": "2026-12-10T18:05:13+00:00",
+ "factor": 0.590719,
  "descuento": 38,
- "actualizado": "2026-12-10T12:15:13+00:00",
+ "actualizado": "2026-12-10T18:05:13+00:00",
  "manual": false,
  "error": null,
  "binanceAnuncios": [
@@ -22,38 +22,38 @@
    "promocionado": false
   },
   {
-   "precio": 1107.6,
-   "anunciante": "Cachy13Usdt",
+   "precio": 1109.0,
+   "anunciante": "-ROMA-",
    "promocionado": false
   },
   {
-   "precio": 1107.5,
+   "precio": 1107.0,
+   "anunciante": "Fraineesluque",
+   "promocionado": false
+  },
+  {
+   "precio": 1106.0,
    "anunciante": "TheOchoa",
    "promocionado": false
   },
   {
-   "precio": 1105.2,
-   "anunciante": "GAMBINO-",
+   "precio": 1105.6,
+   "anunciante": "WillyWonka-",
    "promocionado": false
   },
   {
-   "precio": 1105.001,
-   "anunciante": "贝DonnaPaulsen贝",
+   "precio": 1105.5,
+   "anunciante": "-TSxRV-",
    "promocionado": false
   },
   {
-   "precio": 1105.0,
-   "anunciante": "FANSCRIPTO",
+   "precio": 1105.3,
+   "anunciante": "TENKA_HOLDINGS",
    "promocionado": false
   },
   {
-   "precio": 1105.0,
-   "anunciante": "RubenNYC",
-   "promocionado": false
-  },
-  {
-   "precio": 1105.0,
-   "anunciante": "Verysafef",
+   "precio": 1105.13,
+   "anunciante": "ENVIO-COMPROBANTE",
    "promocionado": false
   }
  ],
