@@ -1,61 +1,61 @@
 {
- "revisado": "2026-12-09T12:15:13+00:00",
- "binance": 1100.667,
+ "revisado": "2026-12-10T12:15:13+00:00",
+ "binance": 1108.3667,
  "binancePrecios": [
-  1101.001,
-  1101.0,
-  1100.0
+  1110.0,
+  1107.6,
+  1107.5
  ],
- "binanceActualizado": "2026-12-09T12:15:13+00:00",
- "bcv": 937.3539,
+ "binanceActualizado": "2026-12-10T12:15:13+00:00",
+ "bcv": 938.4037,
  "fuenteBcv": "ve.dolarapi.com",
- "bcvActualizado": "2026-12-09T12:15:13+00:00",
- "factor": 0.587114,
- "descuento": 39,
- "actualizado": "2026-12-09T12:15:13+00:00",
+ "bcvActualizado": "2026-12-10T12:15:13+00:00",
+ "factor": 0.59056,
+ "descuento": 38,
+ "actualizado": "2026-12-10T12:15:13+00:00",
  "manual": false,
  "error": null,
  "binanceAnuncios": [
   {
-   "precio": 1101.001,
-   "anunciante": "Amaev_cripto",
+   "precio": 1110.0,
+   "anunciante": "CAMBIOBEMOVIL",
    "promocionado": false
   },
   {
-   "precio": 1101.0,
-   "anunciante": "-Akopan-",
+   "precio": 1107.6,
+   "anunciante": "Cachy13Usdt",
    "promocionado": false
   },
   {
-   "precio": 1100.0,
-   "anunciante": "TelecambioVE",
+   "precio": 1107.5,
+   "anunciante": "TheOchoa",
    "promocionado": false
   },
   {
-   "precio": 1100.0,
-   "anunciante": "EleguaOshun",
+   "precio": 1105.2,
+   "anunciante": "GAMBINO-",
    "promocionado": false
   },
   {
-   "precio": 1100.0,
-   "anunciante": "贝HarveySpecter贝",
+   "precio": 1105.001,
+   "anunciante": "贝DonnaPaulsen贝",
    "promocionado": false
   },
   {
-   "precio": 1099.4,
-   "anunciante": "LuxuryBusiness",
+   "precio": 1105.0,
+   "anunciante": "FANSCRIPTO",
    "promocionado": false
   },
   {
-   "precio": 1099.2,
-   "anunciante": "MultiCambios_RR",
+   "precio": 1105.0,
+   "anunciante": "RubenNYC",
    "promocionado": false
   },
   {
-   "precio": 1099.1,
-   "anunciante": "ENVIO-COMPROBANTE",
+   "precio": 1105.0,
+   "anunciante": "Verysafef",
    "promocionado": false
   }
  ],
- "fecha": "2026-12-09"
+ "fecha": "2026-12-10"
 }
