@@ -1,61 +1,61 @@
 {
- "revisado": "2026-12-10T18:05:13+00:00",
- "binance": 1108.6667,
+ "revisado": "2026-12-11T05:48:11+00:00",
+ "binance": 1097.7,
  "binancePrecios": [
-  1110.0,
-  1109.0,
-  1107.0
+  1098.7,
+  1098.0,
+  1096.4
  ],
- "binanceActualizado": "2026-12-10T18:05:13+00:00",
- "bcv": 938.4037,
+ "binanceActualizado": "2026-12-11T05:48:11+00:00",
+ "bcv": 939.3233,
  "fuenteBcv": "ve.dolarapi.com",
- "bcvActualizado": "2026-12-10T18:05:13+00:00",
- "factor": 0.590719,
- "descuento": 38,
- "actualizado": "2026-12-10T18:05:13+00:00",
+ "bcvActualizado": "2026-12-11T05:48:11+00:00",
+ "factor": 0.584304,
+ "descuento": 39,
+ "actualizado": "2026-12-11T05:48:11+00:00",
  "manual": false,
  "error": null,
  "binanceAnuncios": [
   {
-   "precio": 1110.0,
-   "anunciante": "CAMBIOBEMOVIL",
+   "precio": 1098.7,
+   "anunciante": "albertitojose",
    "promocionado": false
   },
   {
-   "precio": 1109.0,
-   "anunciante": "-ROMA-",
+   "precio": 1098.0,
+   "anunciante": "trebol777",
    "promocionado": false
   },
   {
-   "precio": 1107.0,
-   "anunciante": "Fraineesluque",
+   "precio": 1096.4,
+   "anunciante": "OráculoFinanciero",
    "promocionado": false
   },
   {
-   "precio": 1106.0,
-   "anunciante": "TheOchoa",
+   "precio": 1096.0,
+   "anunciante": "Puro lomito",
    "promocionado": false
   },
   {
-   "precio": 1105.6,
-   "anunciante": "WillyWonka-",
+   "precio": 1095.5,
+   "anunciante": "barcelona2365",
    "promocionado": false
   },
   {
-   "precio": 1105.5,
-   "anunciante": "-TSxRV-",
+   "precio": 1095.449,
+   "anunciante": "Drewar9",
    "promocionado": false
   },
   {
-   "precio": 1105.3,
-   "anunciante": "TENKA_HOLDINGS",
+   "precio": 1095.001,
+   "anunciante": "FlashCambios1",
    "promocionado": false
   },
   {
-   "precio": 1105.13,
-   "anunciante": "ENVIO-COMPROBANTE",
+   "precio": 1095.0,
+   "anunciante": "NilsonCLeon",
    "promocionado": false
   }
  ],
- "fecha": "2026-12-10"
+ "fecha": "2026-12-11"
 }
