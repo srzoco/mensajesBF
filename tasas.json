@@ -1,61 +1,61 @@
 {
- "revisado": "2026-12-11T05:48:11+00:00",
- "binance": 1097.7,
+ "revisado": "2026-12-12T05:47:10+00:00",
+ "binance": 1100.0067,
  "binancePrecios": [
-  1098.7,
-  1098.0,
-  1096.4
+  1102.0,
+  1099.1,
+  1098.92
  ],
- "binanceActualizado": "2026-12-11T05:48:11+00:00",
+ "binanceActualizado": "2026-12-12T05:47:10+00:00",
  "bcv": 939.3233,
  "fuenteBcv": "ve.dolarapi.com",
- "bcvActualizado": "2026-12-11T05:48:11+00:00",
- "factor": 0.584304,
+ "bcvActualizado": "2026-12-12T05:47:10+00:00",
+ "factor": 0.585531,
  "descuento": 39,
- "actualizado": "2026-12-11T05:48:11+00:00",
+ "actualizado": "2026-12-12T05:47:10+00:00",
  "manual": false,
  "error": null,
  "binanceAnuncios": [
   {
-   "precio": 1098.7,
-   "anunciante": "albertitojose",
+   "precio": 1102.0,
+   "anunciante": "involympo",
    "promocionado": false
   },
   {
-   "precio": 1098.0,
-   "anunciante": "trebol777",
+   "precio": 1099.1,
+   "anunciante": "Toshiro626",
    "promocionado": false
   },
   {
-   "precio": 1096.4,
-   "anunciante": "OráculoFinanciero",
+   "precio": 1098.92,
+   "anunciante": "-DRASIX-",
    "promocionado": false
   },
   {
-   "precio": 1096.0,
-   "anunciante": "Puro lomito",
+   "precio": 1098.92,
+   "anunciante": "Cambioscorleone",
    "promocionado": false
   },
   {
-   "precio": 1095.5,
-   "anunciante": "barcelona2365",
+   "precio": 1098.85,
+   "anunciante": "Bull_Rrun_Trading",
    "promocionado": false
   },
   {
-   "precio": 1095.449,
-   "anunciante": "Drewar9",
+   "precio": 1098.601,
+   "anunciante": "CONFIABLE-SERVICIOS",
    "promocionado": false
   },
   {
-   "precio": 1095.001,
-   "anunciante": "FlashCambios1",
+   "precio": 1098.6,
+   "anunciante": "RevoderExchange",
    "promocionado": false
   },
   {
-   "precio": 1095.0,
-   "anunciante": "NilsonCLeon",
+   "precio": 1098.55,
+   "anunciante": "YAMISENSEI",
    "promocionado": false
   }
  ],
- "fecha": "2026-12-11"
+ "fecha": "2026-12-12"
 }
