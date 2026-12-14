@@ -1,61 +1,61 @@
 {
- "revisado": "2026-12-13T04:19:27+00:00",
- "binance": 1095.722,
+ "revisado": "2026-12-14T12:15:11+00:00",
+ "binance": 1090.5,
  "binancePrecios": [
-  1096.666,
-  1095.5,
-  1095.0
+  1091.0,
+  1090.5,
+  1090.0
  ],
- "binanceActualizado": "2026-12-13T04:19:27+00:00",
+ "binanceActualizado": "2026-12-14T12:15:11+00:00",
  "bcv": 939.3233,
  "fuenteBcv": "ve.dolarapi.com",
- "bcvActualizado": "2026-12-13T04:19:27+00:00",
- "factor": 0.583251,
+ "bcvActualizado": "2026-12-14T12:15:11+00:00",
+ "factor": 0.580471,
  "descuento": 39,
- "actualizado": "2026-12-13T04:19:27+00:00",
+ "actualizado": "2026-12-14T12:15:11+00:00",
  "manual": false,
  "error": null,
  "binanceAnuncios": [
   {
-   "precio": 1096.666,
-   "anunciante": "LAZER1406",
+   "precio": 1091.0,
+   "anunciante": "Juanshez",
    "promocionado": false
   },
   {
-   "precio": 1095.5,
-   "anunciante": "Legend 24",
+   "precio": 1090.5,
+   "anunciante": "TheOchoa",
    "promocionado": false
   },
   {
-   "precio": 1095.0,
-   "anunciante": "GladinoCapital",
+   "precio": 1090.0,
+   "anunciante": "ArepaConCafe",
    "promocionado": false
   },
   {
-   "precio": 1094.678,
-   "anunciante": "TOPlevelS",
+   "precio": 1090.0,
+   "anunciante": "inverck",
    "promocionado": false
   },
   {
-   "precio": 1094.601,
-   "anunciante": "胡须医生",
+   "precio": 1089.5,
+   "anunciante": "FUERZA_ELITE",
    "promocionado": false
   },
   {
-   "precio": 1094.6,
-   "anunciante": "RevoderExchange",
+   "precio": 1089.2,
+   "anunciante": "EverCryptoUSDT ",
    "promocionado": false
   },
   {
-   "precio": 1094.51,
-   "anunciante": "los100cien",
+   "precio": 1089.15,
+   "anunciante": "SecurityExpress",
    "promocionado": false
   },
   {
-   "precio": 1094.5,
-   "anunciante": "Inversiones-ADSC",
+   "precio": 1089.1,
+   "anunciante": "Intercambiosflash",
    "promocionado": false
   }
  ],
- "fecha": "2026-12-13"
+ "fecha": "2026-12-14"
 }
