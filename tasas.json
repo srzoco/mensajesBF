@@ -1,61 +1,61 @@
 {
- "revisado": "2026-12-14T12:15:11+00:00",
- "binance": 1090.5,
+ "revisado": "2026-12-15T09:59:36+00:00",
+ "binance": 1078.6667,
  "binancePrecios": [
-  1091.0,
-  1090.5,
-  1090.0
+  1088.0,
+  1076.0,
+  1072.0
  ],
- "binanceActualizado": "2026-12-14T12:15:11+00:00",
- "bcv": 939.3233,
+ "binanceActualizado": "2026-12-15T09:59:36+00:00",
+ "bcv": 939.5581,
  "fuenteBcv": "ve.dolarapi.com",
- "bcvActualizado": "2026-12-14T12:15:11+00:00",
- "factor": 0.580471,
- "descuento": 39,
- "actualizado": "2026-12-14T12:15:11+00:00",
+ "bcvActualizado": "2026-12-15T09:59:36+00:00",
+ "factor": 0.574029,
+ "descuento": 40,
+ "actualizado": "2026-12-15T09:59:36+00:00",
  "manual": false,
  "error": null,
  "binanceAnuncios": [
   {
-   "precio": 1091.0,
-   "anunciante": "Juanshez",
+   "precio": 1088.0,
+   "anunciante": " El moreno ",
    "promocionado": false
   },
   {
-   "precio": 1090.5,
-   "anunciante": "TheOchoa",
+   "precio": 1076.0,
+   "anunciante": "Chambao-trade",
    "promocionado": false
   },
   {
-   "precio": 1090.0,
-   "anunciante": "ArepaConCafe",
+   "precio": 1072.0,
+   "anunciante": "Odiseo_09",
    "promocionado": false
   },
   {
-   "precio": 1090.0,
-   "anunciante": "inverck",
+   "precio": 1071.5,
+   "anunciante": "IndicaExchanges",
    "promocionado": false
   },
   {
-   "precio": 1089.5,
-   "anunciante": "FUERZA_ELITE",
+   "precio": 1071.5,
+   "anunciante": "Yosedg",
    "promocionado": false
   },
   {
-   "precio": 1089.2,
-   "anunciante": "EverCryptoUSDT ",
+   "precio": 1071.2,
+   "anunciante": "YenderFlashP2P",
    "promocionado": false
   },
   {
-   "precio": 1089.15,
-   "anunciante": "SecurityExpress",
+   "precio": 1071.1,
+   "anunciante": "User-95450",
    "promocionado": false
   },
   {
-   "precio": 1089.1,
-   "anunciante": "Intercambiosflash",
+   "precio": 1071.01,
+   "anunciante": "-TobiramaSenju",
    "promocionado": false
   }
  ],
- "fecha": "2026-12-14"
+ "fecha": "2026-12-15"
 }
