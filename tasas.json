@@ -1,18 +1,18 @@
 {
- "revisado": "2026-12-17T12:37:30+00:00",
- "binance": 1065.34,
+ "revisado": "2026-12-17T12:38:08+00:00",
+ "binance": 1065.2667,
  "binancePrecios": [
   1076.0,
-  1060.02,
-  1060.0
+  1060.0,
+  1059.8
  ],
- "binanceActualizado": "2026-12-17T12:37:30+00:00",
+ "binanceActualizado": "2026-12-17T12:38:08+00:00",
  "bcv": 939.9151,
  "fuenteBcv": "ve.dolarapi.com",
- "bcvActualizado": "2026-12-17T12:37:30+00:00",
- "factor": 0.566721,
+ "bcvActualizado": "2026-12-17T12:38:08+00:00",
+ "factor": 0.566682,
  "descuento": 41,
- "actualizado": "2026-12-17T12:37:30+00:00",
+ "actualizado": "2026-12-17T12:38:08+00:00",
  "manual": false,
  "error": null,
  "binanceAnuncios": [
@@ -22,13 +22,13 @@
    "promocionado": false
   },
   {
-   "precio": 1060.02,
-   "anunciante": "AndradeGascon",
+   "precio": 1060.0,
+   "anunciante": "el_que_te_detona",
    "promocionado": false
   },
   {
-   "precio": 1060.0,
-   "anunciante": "el_que_te_detona",
+   "precio": 1059.8,
+   "anunciante": "VeloFlux",
    "promocionado": false
   },
   {
@@ -38,12 +38,7 @@
   },
   {
    "precio": 1059.01,
-   "anunciante": "ROMIQ",
-   "promocionado": false
-  },
-  {
-   "precio": 1059.005,
-   "anunciante": "Inversor_RAA_Oficial",
+   "anunciante": "AndradeGascon",
    "promocionado": false
   },
   {
@@ -54,6 +49,11 @@
   {
    "precio": 1059.0,
    "anunciante": "Bernaaaaaaa",
+   "promocionado": false
+  },
+  {
+   "precio": 1059.0,
+   "anunciante": "KAIROS333",
    "promocionado": false
   }
  ],
