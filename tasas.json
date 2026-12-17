@@ -1,18 +1,18 @@
 {
- "revisado": "2026-12-17T12:15:26+00:00",
- "binance": 1064.3333,
+ "revisado": "2026-12-17T12:37:30+00:00",
+ "binance": 1065.34,
  "binancePrecios": [
   1076.0,
-  1060.0,
-  1057.0
+  1060.02,
+  1060.0
  ],
- "binanceActualizado": "2026-12-17T12:15:26+00:00",
+ "binanceActualizado": "2026-12-17T12:37:30+00:00",
  "bcv": 939.9151,
  "fuenteBcv": "ve.dolarapi.com",
- "bcvActualizado": "2026-12-17T12:15:26+00:00",
- "factor": 0.566186,
+ "bcvActualizado": "2026-12-17T12:37:30+00:00",
+ "factor": 0.566721,
  "descuento": 41,
- "actualizado": "2026-12-17T12:15:26+00:00",
+ "actualizado": "2026-12-17T12:37:30+00:00",
  "manual": false,
  "error": null,
  "binanceAnuncios": [
@@ -22,38 +22,38 @@
    "promocionado": false
   },
   {
+   "precio": 1060.02,
+   "anunciante": "AndradeGascon",
+   "promocionado": false
+  },
+  {
    "precio": 1060.0,
-   "anunciante": "Slou731",
+   "anunciante": "el_que_te_detona",
    "promocionado": false
   },
   {
-   "precio": 1057.0,
-   "anunciante": "HunterxTrade",
+   "precio": 1059.3,
+   "anunciante": "Alejandromagno2",
    "promocionado": false
   },
   {
-   "precio": 1056.1,
-   "anunciante": "Royrdgz",
+   "precio": 1059.01,
+   "anunciante": "ROMIQ",
    "promocionado": false
   },
   {
-   "precio": 1056.1,
-   "anunciante": "-TobiramaSenju",
+   "precio": 1059.005,
+   "anunciante": "Inversor_RAA_Oficial",
    "promocionado": false
   },
   {
-   "precio": 1056.055,
-   "anunciante": "NEEMESIS",
+   "precio": 1059.001,
+   "anunciante": "AMERICA1492LLC",
    "promocionado": false
   },
   {
-   "precio": 1056.055,
-   "anunciante": "BeaTT",
-   "promocionado": false
-  },
-  {
-   "precio": 1056.054,
-   "anunciante": "RashoMcQueen",
+   "precio": 1059.0,
+   "anunciante": "Bernaaaaaaa",
    "promocionado": false
   }
  ],
