@@ -1,18 +1,18 @@
 {
- "revisado": "2026-12-16T05:53:36+00:00",
- "binance": 1064.6667,
+ "revisado": "2026-12-17T12:15:26+00:00",
+ "binance": 1064.3333,
  "binancePrecios": [
   1076.0,
-  1059.0,
-  1059.0
+  1060.0,
+  1057.0
  ],
- "binanceActualizado": "2026-12-16T05:53:36+00:00",
- "bcv": 939.7554,
+ "binanceActualizado": "2026-12-17T12:15:26+00:00",
+ "bcv": 939.9151,
  "fuenteBcv": "ve.dolarapi.com",
- "bcvActualizado": "2026-12-16T05:53:36+00:00",
- "factor": 0.566459,
+ "bcvActualizado": "2026-12-17T12:15:26+00:00",
+ "factor": 0.566186,
  "descuento": 41,
- "actualizado": "2026-12-16T05:53:36+00:00",
+ "actualizado": "2026-12-17T12:15:26+00:00",
  "manual": false,
  "error": null,
  "binanceAnuncios": [
@@ -22,40 +22,40 @@
    "promocionado": false
   },
   {
-   "precio": 1059.0,
-   "anunciante": "User-b8c3f0ij",
+   "precio": 1060.0,
+   "anunciante": "Slou731",
    "promocionado": false
   },
   {
-   "precio": 1059.0,
-   "anunciante": "MultiNJ",
+   "precio": 1057.0,
+   "anunciante": "HunterxTrade",
    "promocionado": false
   },
   {
-   "precio": 1058.0,
-   "anunciante": "nizama28",
+   "precio": 1056.1,
+   "anunciante": "Royrdgz",
    "promocionado": false
   },
   {
-   "precio": 1057.75,
-   "anunciante": "MarceciccaP2P",
+   "precio": 1056.1,
+   "anunciante": "-TobiramaSenju",
    "promocionado": false
   },
   {
-   "precio": 1057.7,
-   "anunciante": "CryptosVIP",
+   "precio": 1056.055,
+   "anunciante": "NEEMESIS",
    "promocionado": false
   },
   {
-   "precio": 1057.554,
-   "anunciante": "Agente_A",
+   "precio": 1056.055,
+   "anunciante": "BeaTT",
    "promocionado": false
   },
   {
-   "precio": 1057.55,
-   "anunciante": "TraderMasterrr",
+   "precio": 1056.054,
+   "anunciante": "RashoMcQueen",
    "promocionado": false
   }
  ],
- "fecha": "2026-12-16"
+ "fecha": "2026-12-17"
 }
