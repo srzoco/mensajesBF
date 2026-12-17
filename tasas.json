@@ -1,18 +1,18 @@
 {
- "revisado": "2026-12-17T12:38:08+00:00",
- "binance": 1065.2667,
+ "revisado": "2026-12-17T12:42:20+00:00",
+ "binance": 1064.4833,
  "binancePrecios": [
   1076.0,
-  1060.0,
-  1059.8
+  1058.8,
+  1058.65
  ],
- "binanceActualizado": "2026-12-17T12:38:08+00:00",
+ "binanceActualizado": "2026-12-17T12:42:20+00:00",
  "bcv": 939.9151,
  "fuenteBcv": "ve.dolarapi.com",
- "bcvActualizado": "2026-12-17T12:38:08+00:00",
- "factor": 0.566682,
+ "bcvActualizado": "2026-12-17T12:42:20+00:00",
+ "factor": 0.566266,
  "descuento": 41,
- "actualizado": "2026-12-17T12:38:08+00:00",
+ "actualizado": "2026-12-17T12:42:20+00:00",
  "manual": false,
  "error": null,
  "binanceAnuncios": [
@@ -22,38 +22,38 @@
    "promocionado": false
   },
   {
-   "precio": 1060.0,
-   "anunciante": "el_que_te_detona",
+   "precio": 1058.8,
+   "anunciante": "LGzus",
    "promocionado": false
   },
   {
-   "precio": 1059.8,
-   "anunciante": "VeloFlux",
+   "precio": 1058.65,
+   "anunciante": "_Vortex12_",
    "promocionado": false
   },
   {
-   "precio": 1059.3,
-   "anunciante": "Alejandromagno2",
+   "precio": 1058.5,
+   "anunciante": "Dynamo_A",
    "promocionado": false
   },
   {
-   "precio": 1059.01,
-   "anunciante": "AndradeGascon",
+   "precio": 1058.3,
+   "anunciante": "P2P-44313cy7",
    "promocionado": false
   },
   {
-   "precio": 1059.001,
-   "anunciante": "AMERICA1492LLC",
+   "precio": 1058.016,
+   "anunciante": "NEEMESIS",
    "promocionado": false
   },
   {
-   "precio": 1059.0,
-   "anunciante": "Bernaaaaaaa",
+   "precio": 1058.011,
+   "anunciante": "EconomistExpertDani",
    "promocionado": false
   },
   {
-   "precio": 1059.0,
-   "anunciante": "KAIROS333",
+   "precio": 1058.011,
+   "anunciante": "BryanOcconer",
    "promocionado": false
   }
  ],
