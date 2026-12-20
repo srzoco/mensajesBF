@@ -1,61 +1,61 @@
 {
- "revisado": "2026-12-19T12:15:12+00:00",
- "binance": 1108.0033,
+ "revisado": "2026-12-20T12:15:12+00:00",
+ "binance": 1098.1377,
  "binancePrecios": [
-  1108.01,
-  1108.0,
-  1108.0
+  1098.2,
+  1098.113,
+  1098.1
  ],
- "binanceActualizado": "2026-12-19T12:15:12+00:00",
+ "binanceActualizado": "2026-12-20T12:15:12+00:00",
  "bcv": 940.7704,
  "fuenteBcv": "ve.dolarapi.com",
- "bcvActualizado": "2026-12-19T12:15:12+00:00",
- "factor": 0.588881,
+ "bcvActualizado": "2026-12-20T12:15:12+00:00",
+ "factor": 0.583637,
  "descuento": 39,
- "actualizado": "2026-12-19T12:15:12+00:00",
+ "actualizado": "2026-12-20T12:15:12+00:00",
  "manual": false,
  "error": null,
  "binanceAnuncios": [
   {
-   "precio": 1108.01,
-   "anunciante": "Aanda73",
+   "precio": 1098.2,
+   "anunciante": "CAMBIOS_TURK",
    "promocionado": false
   },
   {
-   "precio": 1108.0,
-   "anunciante": "OLDesk",
+   "precio": 1098.113,
+   "anunciante": "Fast_reliable16",
    "promocionado": false
   },
   {
-   "precio": 1108.0,
-   "anunciante": "azulexchange",
+   "precio": 1098.1,
+   "anunciante": "agustinS27",
    "promocionado": false
   },
   {
-   "precio": 1108.0,
-   "anunciante": "yunexpress",
+   "precio": 1098.1,
+   "anunciante": "Sg-Cambioseguro",
    "promocionado": false
   },
   {
-   "precio": 1107.0,
-   "anunciante": "-ROMA-",
+   "precio": 1097.55,
+   "anunciante": "caramedio",
    "promocionado": false
   },
   {
-   "precio": 1107.0,
-   "anunciante": "WorldCriptoo",
+   "precio": 1097.522,
+   "anunciante": "Luis1612",
    "promocionado": false
   },
   {
-   "precio": 1106.0,
-   "anunciante": "sluis",
+   "precio": 1097.52,
+   "anunciante": "CachicamoP2P",
    "promocionado": false
   },
   {
-   "precio": 1106.0,
-   "anunciante": "Mbelectronics",
+   "precio": 1097.507,
+   "anunciante": "aconde15",
    "promocionado": false
   }
  ],
- "fecha": "2026-12-19"
+ "fecha": "2026-12-20"
 }
