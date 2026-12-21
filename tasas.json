@@ -1,61 +1,61 @@
 {
- "revisado": "2026-12-20T12:15:12+00:00",
- "binance": 1098.1377,
+ "revisado": "2026-12-21T12:15:16+00:00",
+ "binance": 1096.0567,
  "binancePrecios": [
-  1098.2,
-  1098.113,
-  1098.1
+  1096.17,
+  1096.0,
+  1096.0
  ],
- "binanceActualizado": "2026-12-20T12:15:12+00:00",
- "bcv": 940.7704,
+ "binanceActualizado": "2026-12-21T12:15:16+00:00",
+ "bcv": 947.4028,
  "fuenteBcv": "ve.dolarapi.com",
- "bcvActualizado": "2026-12-20T12:15:12+00:00",
- "factor": 0.583637,
- "descuento": 39,
- "actualizado": "2026-12-20T12:15:12+00:00",
+ "bcvActualizado": "2026-12-21T12:15:16+00:00",
+ "factor": 0.578453,
+ "descuento": 40,
+ "actualizado": "2026-12-21T12:15:16+00:00",
  "manual": false,
  "error": null,
  "binanceAnuncios": [
   {
-   "precio": 1098.2,
-   "anunciante": "CAMBIOS_TURK",
+   "precio": 1096.17,
+   "anunciante": "Comercio_Eficiente",
    "promocionado": false
   },
   {
-   "precio": 1098.113,
-   "anunciante": "Fast_reliable16",
+   "precio": 1096.0,
+   "anunciante": "JJRS_GAGD",
    "promocionado": false
   },
   {
-   "precio": 1098.1,
-   "anunciante": "agustinS27",
+   "precio": 1096.0,
+   "anunciante": "LGD04",
    "promocionado": false
   },
   {
-   "precio": 1098.1,
-   "anunciante": "Sg-Cambioseguro",
+   "precio": 1095.9,
+   "anunciante": "CambioSExpreessS",
    "promocionado": false
   },
   {
-   "precio": 1097.55,
-   "anunciante": "caramedio",
+   "precio": 1095.852,
+   "anunciante": "FUERZA_ELITE",
    "promocionado": false
   },
   {
-   "precio": 1097.522,
-   "anunciante": "Luis1612",
+   "precio": 1095.851,
+   "anunciante": "SEGUROS_LLC",
    "promocionado": false
   },
   {
-   "precio": 1097.52,
-   "anunciante": "CachicamoP2P",
+   "precio": 1095.6,
+   "anunciante": "GAleja1011",
    "promocionado": false
   },
   {
-   "precio": 1097.507,
-   "anunciante": "aconde15",
+   "precio": 1095.6,
+   "anunciante": "ForexEchangeGlobal",
    "promocionado": false
   }
  ],
- "fecha": "2026-12-20"
+ "fecha": "2026-12-21"
 }
