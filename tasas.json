@@ -1,61 +1,61 @@
 {
- "revisado": "2026-12-21T12:15:16+00:00",
- "binance": 1096.0567,
+ "revisado": "2026-12-22T12:15:15+00:00",
+ "binance": 1080.0,
  "binancePrecios": [
-  1096.17,
-  1096.0,
-  1096.0
+  1081.5,
+  1079.5,
+  1079.0
  ],
- "binanceActualizado": "2026-12-21T12:15:16+00:00",
- "bcv": 947.4028,
+ "binanceActualizado": "2026-12-22T12:15:15+00:00",
+ "bcv": 948.4638,
  "fuenteBcv": "ve.dolarapi.com",
- "bcvActualizado": "2026-12-21T12:15:16+00:00",
- "factor": 0.578453,
- "descuento": 40,
- "actualizado": "2026-12-21T12:15:16+00:00",
+ "bcvActualizado": "2026-12-22T12:15:15+00:00",
+ "factor": 0.569342,
+ "descuento": 41,
+ "actualizado": "2026-12-22T12:15:15+00:00",
  "manual": false,
  "error": null,
  "binanceAnuncios": [
   {
-   "precio": 1096.17,
-   "anunciante": "Comercio_Eficiente",
+   "precio": 1081.5,
+   "anunciante": "IliaTopuria",
    "promocionado": false
   },
   {
-   "precio": 1096.0,
-   "anunciante": "JJRS_GAGD",
+   "precio": 1079.5,
+   "anunciante": "彡ReinaPepiadaCoin彡",
    "promocionado": false
   },
   {
-   "precio": 1096.0,
-   "anunciante": "LGD04",
+   "precio": 1079.0,
+   "anunciante": "NexusPremiun",
    "promocionado": false
   },
   {
-   "precio": 1095.9,
-   "anunciante": "CambioSExpreessS",
+   "precio": 1078.601,
+   "anunciante": "ENVIO-COMPROBANTE",
    "promocionado": false
   },
   {
-   "precio": 1095.852,
-   "anunciante": "FUERZA_ELITE",
+   "precio": 1078.501,
+   "anunciante": "-MEDUSA-",
    "promocionado": false
   },
   {
-   "precio": 1095.851,
-   "anunciante": "SEGUROS_LLC",
+   "precio": 1078.5,
+   "anunciante": "Cr-Seven",
    "promocionado": false
   },
   {
-   "precio": 1095.6,
-   "anunciante": "GAleja1011",
+   "precio": 1078.3,
+   "anunciante": "EXCELENTE-",
    "promocionado": false
   },
   {
-   "precio": 1095.6,
-   "anunciante": "ForexEchangeGlobal",
+   "precio": 1078.001,
+   "anunciante": "Bugyrizk",
    "promocionado": false
   }
  ],
- "fecha": "2026-12-21"
+ "fecha": "2026-12-22"
 }
