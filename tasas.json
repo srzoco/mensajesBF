@@ -1,61 +1,61 @@
 {
- "revisado": "2026-12-22T12:15:15+00:00",
- "binance": 1080.0,
+ "revisado": "2026-12-23T12:15:13+00:00",
+ "binance": 1082.3,
  "binancePrecios": [
-  1081.5,
-  1079.5,
-  1079.0
+  1082.7,
+  1082.1,
+  1082.1
  ],
- "binanceActualizado": "2026-12-22T12:15:15+00:00",
- "bcv": 948.4638,
+ "binanceActualizado": "2026-12-23T12:15:13+00:00",
+ "bcv": 948.9664,
  "fuenteBcv": "ve.dolarapi.com",
- "bcvActualizado": "2026-12-22T12:15:15+00:00",
- "factor": 0.569342,
- "descuento": 41,
- "actualizado": "2026-12-22T12:15:15+00:00",
+ "bcvActualizado": "2026-12-23T12:15:13+00:00",
+ "factor": 0.570252,
+ "descuento": 40,
+ "actualizado": "2026-12-23T12:15:13+00:00",
  "manual": false,
  "error": null,
  "binanceAnuncios": [
   {
-   "precio": 1081.5,
-   "anunciante": "IliaTopuria",
+   "precio": 1082.7,
+   "anunciante": "P2P_ELITE_VIP",
    "promocionado": false
   },
   {
-   "precio": 1079.5,
-   "anunciante": "彡ReinaPepiadaCoin彡",
+   "precio": 1082.1,
+   "anunciante": "EL-PODER-ES-DE-DIOS",
    "promocionado": false
   },
   {
-   "precio": 1079.0,
-   "anunciante": "NexusPremiun",
+   "precio": 1082.1,
+   "anunciante": "TAZ-P2P",
    "promocionado": false
   },
   {
-   "precio": 1078.601,
-   "anunciante": "ENVIO-COMPROBANTE",
+   "precio": 1082.1,
+   "anunciante": "Comercializadora_MAC",
    "promocionado": false
   },
   {
-   "precio": 1078.501,
-   "anunciante": "-MEDUSA-",
+   "precio": 1082.056,
+   "anunciante": "YisusCambios",
    "promocionado": false
   },
   {
-   "precio": 1078.5,
-   "anunciante": "Cr-Seven",
+   "precio": 1082.055,
+   "anunciante": "BeaTT",
    "promocionado": false
   },
   {
-   "precio": 1078.3,
-   "anunciante": "EXCELENTE-",
+   "precio": 1082.005,
+   "anunciante": "llego-el-jefe",
    "promocionado": false
   },
   {
-   "precio": 1078.001,
-   "anunciante": "Bugyrizk",
+   "precio": 1082.0,
+   "anunciante": "Mdtextilcrypto",
    "promocionado": false
   }
  ],
- "fecha": "2026-12-22"
+ "fecha": "2026-12-23"
 }
