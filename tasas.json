@@ -1,61 +1,61 @@
 {
- "revisado": "2026-12-23T12:15:13+00:00",
- "binance": 1082.3,
+ "revisado": "2026-12-24T12:15:12+00:00",
+ "binance": 1105.8333,
  "binancePrecios": [
-  1082.7,
-  1082.1,
-  1082.1
+  1106.0,
+  1106.0,
+  1105.5
  ],
- "binanceActualizado": "2026-12-23T12:15:13+00:00",
+ "binanceActualizado": "2026-12-24T12:15:12+00:00",
  "bcv": 948.9664,
  "fuenteBcv": "ve.dolarapi.com",
- "bcvActualizado": "2026-12-23T12:15:13+00:00",
- "factor": 0.570252,
- "descuento": 40,
- "actualizado": "2026-12-23T12:15:13+00:00",
+ "bcvActualizado": "2026-12-24T12:15:12+00:00",
+ "factor": 0.582651,
+ "descuento": 39,
+ "actualizado": "2026-12-24T12:15:12+00:00",
  "manual": false,
  "error": null,
  "binanceAnuncios": [
   {
-   "precio": 1082.7,
-   "anunciante": "P2P_ELITE_VIP",
+   "precio": 1106.0,
+   "anunciante": "Ginoagropecuaria",
    "promocionado": false
   },
   {
-   "precio": 1082.1,
-   "anunciante": "EL-PODER-ES-DE-DIOS",
+   "precio": 1106.0,
+   "anunciante": "CambiosLaFortaleza",
    "promocionado": false
   },
   {
-   "precio": 1082.1,
-   "anunciante": "TAZ-P2P",
+   "precio": 1105.5,
+   "anunciante": "INVSP",
    "promocionado": false
   },
   {
-   "precio": 1082.1,
-   "anunciante": "Comercializadora_MAC",
+   "precio": 1105.3,
+   "anunciante": "REINALDOELGATO",
    "promocionado": false
   },
   {
-   "precio": 1082.056,
-   "anunciante": "YisusCambios",
+   "precio": 1105.1,
+   "anunciante": "EL-EXTRANJERO",
    "promocionado": false
   },
   {
-   "precio": 1082.055,
-   "anunciante": "BeaTT",
+   "precio": 1105.005,
+   "anunciante": "TeresaCrip",
    "promocionado": false
   },
   {
-   "precio": 1082.005,
-   "anunciante": "llego-el-jefe",
+   "precio": 1105.0,
+   "anunciante": "famerica",
    "promocionado": false
   },
   {
-   "precio": 1082.0,
-   "anunciante": "Mdtextilcrypto",
+   "precio": 1105.0,
+   "anunciante": "Trader-EFJP",
    "promocionado": false
   }
  ],
- "fecha": "2026-12-23"
+ "fecha": "2026-12-24"
 }
