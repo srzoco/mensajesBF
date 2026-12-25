@@ -1,61 +1,61 @@
 {
- "revisado": "2026-12-24T12:15:12+00:00",
- "binance": 1105.8333,
+ "revisado": "2026-12-25T12:15:11+00:00",
+ "binance": 1103.7367,
  "binancePrecios": [
-  1106.0,
-  1106.0,
-  1105.5
+  1104.01,
+  1103.7,
+  1103.5
  ],
- "binanceActualizado": "2026-12-24T12:15:12+00:00",
+ "binanceActualizado": "2026-12-25T12:15:11+00:00",
  "bcv": 948.9664,
  "fuenteBcv": "ve.dolarapi.com",
- "bcvActualizado": "2026-12-24T12:15:12+00:00",
- "factor": 0.582651,
+ "bcvActualizado": "2026-12-25T12:15:11+00:00",
+ "factor": 0.581547,
  "descuento": 39,
- "actualizado": "2026-12-24T12:15:12+00:00",
+ "actualizado": "2026-12-25T12:15:11+00:00",
  "manual": false,
  "error": null,
  "binanceAnuncios": [
   {
-   "precio": 1106.0,
-   "anunciante": "Ginoagropecuaria",
+   "precio": 1104.01,
+   "anunciante": "LARV14",
    "promocionado": false
   },
   {
-   "precio": 1106.0,
-   "anunciante": "CambiosLaFortaleza",
+   "precio": 1103.7,
+   "anunciante": "TrustyRetriever",
    "promocionado": false
   },
   {
-   "precio": 1105.5,
-   "anunciante": "INVSP",
+   "precio": 1103.5,
+   "anunciante": "EverCryptoUSDT ",
    "promocionado": false
   },
   {
-   "precio": 1105.3,
-   "anunciante": "REINALDOELGATO",
+   "precio": 1103.22,
+   "anunciante": "CambiosSegurosLB20",
    "promocionado": false
   },
   {
-   "precio": 1105.1,
-   "anunciante": "EL-EXTRANJERO",
+   "precio": 1103.202,
+   "anunciante": "PAGOSYAAA",
    "promocionado": false
   },
   {
-   "precio": 1105.005,
-   "anunciante": "TeresaCrip",
+   "precio": 1103.005,
+   "anunciante": "Aioria1508",
    "promocionado": false
   },
   {
-   "precio": 1105.0,
-   "anunciante": "famerica",
+   "precio": 1103.0,
+   "anunciante": "maisondorada",
    "promocionado": false
   },
   {
-   "precio": 1105.0,
-   "anunciante": "Trader-EFJP",
+   "precio": 1103.0,
+   "anunciante": "PagoYucuta",
    "promocionado": false
   }
  ],
- "fecha": "2026-12-24"
+ "fecha": "2026-12-25"
 }
