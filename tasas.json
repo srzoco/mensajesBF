@@ -1,61 +1,61 @@
 {
- "revisado": "2026-12-25T12:15:11+00:00",
- "binance": 1103.7367,
+ "revisado": "2026-12-26T12:15:11+00:00",
+ "binance": 1118.8,
  "binancePrecios": [
-  1104.01,
-  1103.7,
-  1103.5
+  1119.1,
+  1119.0,
+  1118.3
  ],
- "binanceActualizado": "2026-12-25T12:15:11+00:00",
+ "binanceActualizado": "2026-12-26T12:15:11+00:00",
  "bcv": 948.9664,
  "fuenteBcv": "ve.dolarapi.com",
- "bcvActualizado": "2026-12-25T12:15:11+00:00",
- "factor": 0.581547,
+ "bcvActualizado": "2026-12-26T12:15:11+00:00",
+ "factor": 0.589483,
  "descuento": 39,
- "actualizado": "2026-12-25T12:15:11+00:00",
+ "actualizado": "2026-12-26T12:15:11+00:00",
  "manual": false,
  "error": null,
  "binanceAnuncios": [
   {
-   "precio": 1104.01,
-   "anunciante": "LARV14",
+   "precio": 1119.1,
+   "anunciante": "MentalStagnums",
    "promocionado": false
   },
   {
-   "precio": 1103.7,
-   "anunciante": "TrustyRetriever",
+   "precio": 1119.0,
+   "anunciante": "ENVIO-COMPROBANTE",
    "promocionado": false
   },
   {
-   "precio": 1103.5,
-   "anunciante": "EverCryptoUSDT ",
+   "precio": 1118.3,
+   "anunciante": "CambiosLaFortaleza",
    "promocionado": false
   },
   {
-   "precio": 1103.22,
-   "anunciante": "CambiosSegurosLB20",
+   "precio": 1118.21,
+   "anunciante": "不會不會他不會",
    "promocionado": false
   },
   {
-   "precio": 1103.202,
-   "anunciante": "PAGOSYAAA",
+   "precio": 1118.1,
+   "anunciante": "guamo-1",
    "promocionado": false
   },
   {
-   "precio": 1103.005,
-   "anunciante": "Aioria1508",
+   "precio": 1118.0,
+   "anunciante": "User-95450",
    "promocionado": false
   },
   {
-   "precio": 1103.0,
-   "anunciante": "maisondorada",
+   "precio": 1117.95,
+   "anunciante": "P2P_ALEXANDRA_VIP",
    "promocionado": false
   },
   {
-   "precio": 1103.0,
-   "anunciante": "PagoYucuta",
+   "precio": 1117.91,
+   "anunciante": "Sag87",
    "promocionado": false
   }
  ],
- "fecha": "2026-12-25"
+ "fecha": "2026-12-26"
 }
