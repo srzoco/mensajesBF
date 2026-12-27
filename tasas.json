@@ -1,61 +1,61 @@
 {
- "revisado": "2026-12-26T12:15:11+00:00",
- "binance": 1118.8,
+ "revisado": "2026-12-27T12:15:12+00:00",
+ "binance": 1114.5667,
  "binancePrecios": [
-  1119.1,
-  1119.0,
-  1118.3
+  1115.0,
+  1114.5,
+  1114.2
  ],
- "binanceActualizado": "2026-12-26T12:15:11+00:00",
+ "binanceActualizado": "2026-12-27T12:15:12+00:00",
  "bcv": 948.9664,
  "fuenteBcv": "ve.dolarapi.com",
- "bcvActualizado": "2026-12-26T12:15:11+00:00",
- "factor": 0.589483,
+ "bcvActualizado": "2026-12-27T12:15:12+00:00",
+ "factor": 0.587253,
  "descuento": 39,
- "actualizado": "2026-12-26T12:15:11+00:00",
+ "actualizado": "2026-12-27T12:15:12+00:00",
  "manual": false,
  "error": null,
  "binanceAnuncios": [
   {
-   "precio": 1119.1,
-   "anunciante": "MentalStagnums",
+   "precio": 1115.0,
+   "anunciante": "JJC18",
    "promocionado": false
   },
   {
-   "precio": 1119.0,
-   "anunciante": "ENVIO-COMPROBANTE",
+   "precio": 1114.5,
+   "anunciante": "VEYCOP茶",
    "promocionado": false
   },
   {
-   "precio": 1118.3,
-   "anunciante": "CambiosLaFortaleza",
+   "precio": 1114.2,
+   "anunciante": "wain",
    "promocionado": false
   },
   {
-   "precio": 1118.21,
-   "anunciante": "不會不會他不會",
+   "precio": 1114.0,
+   "anunciante": "wizard",
    "promocionado": false
   },
   {
-   "precio": 1118.1,
-   "anunciante": "guamo-1",
+   "precio": 1114.0,
+   "anunciante": "EL-PODER-ES-DE-DIOS",
    "promocionado": false
   },
   {
-   "precio": 1118.0,
-   "anunciante": "User-95450",
+   "precio": 1114.0,
+   "anunciante": "Trading_professional",
    "promocionado": false
   },
   {
-   "precio": 1117.95,
-   "anunciante": "P2P_ALEXANDRA_VIP",
+   "precio": 1113.7,
+   "anunciante": "NewtScamander",
    "promocionado": false
   },
   {
-   "precio": 1117.91,
-   "anunciante": "Sag87",
+   "precio": 1113.55,
+   "anunciante": "BuenavibraTrader79",
    "promocionado": false
   }
  ],
- "fecha": "2026-12-26"
+ "fecha": "2026-12-27"
 }
