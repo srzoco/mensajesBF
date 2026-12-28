@@ -1,61 +1,61 @@
 {
- "revisado": "2026-12-27T12:15:12+00:00",
- "binance": 1114.5667,
+ "revisado": "2026-12-28T12:15:12+00:00",
+ "binance": 1098.25,
  "binancePrecios": [
-  1115.0,
-  1114.5,
-  1114.2
+  1100.0,
+  1098.4,
+  1096.35
  ],
- "binanceActualizado": "2026-12-27T12:15:12+00:00",
- "bcv": 948.9664,
+ "binanceActualizado": "2026-12-28T12:15:12+00:00",
+ "bcv": 949.2226,
  "fuenteBcv": "ve.dolarapi.com",
- "bcvActualizado": "2026-12-27T12:15:12+00:00",
- "factor": 0.587253,
- "descuento": 39,
- "actualizado": "2026-12-27T12:15:12+00:00",
+ "bcvActualizado": "2026-12-28T12:15:12+00:00",
+ "factor": 0.5785,
+ "descuento": 40,
+ "actualizado": "2026-12-28T12:15:12+00:00",
  "manual": false,
  "error": null,
  "binanceAnuncios": [
   {
-   "precio": 1115.0,
-   "anunciante": "JJC18",
+   "precio": 1100.0,
+   "anunciante": "Wilmarycm",
    "promocionado": false
   },
   {
-   "precio": 1114.5,
-   "anunciante": "VEYCOP茶",
+   "precio": 1098.4,
+   "anunciante": "JesusRozo",
    "promocionado": false
   },
   {
-   "precio": 1114.2,
-   "anunciante": "wain",
+   "precio": 1096.35,
+   "anunciante": "JuanDelu",
    "promocionado": false
   },
   {
-   "precio": 1114.0,
-   "anunciante": "wizard",
+   "precio": 1096.22,
+   "anunciante": "bigmitchum",
    "promocionado": false
   },
   {
-   "precio": 1114.0,
-   "anunciante": "EL-PODER-ES-DE-DIOS",
+   "precio": 1096.202,
+   "anunciante": "angelbitea",
    "promocionado": false
   },
   {
-   "precio": 1114.0,
-   "anunciante": "Trading_professional",
+   "precio": 1096.0,
+   "anunciante": "DJRKO",
    "promocionado": false
   },
   {
-   "precio": 1113.7,
-   "anunciante": "NewtScamander",
+   "precio": 1096.0,
+   "anunciante": "famerica",
    "promocionado": false
   },
   {
-   "precio": 1113.55,
-   "anunciante": "BuenavibraTrader79",
+   "precio": 1096.0,
+   "anunciante": "inverck",
    "promocionado": false
   }
  ],
- "fecha": "2026-12-27"
+ "fecha": "2026-12-28"
 }
