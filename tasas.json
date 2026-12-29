@@ -1,61 +1,61 @@
 {
- "revisado": "2026-12-28T12:15:12+00:00",
- "binance": 1098.25,
+ "revisado": "2026-12-29T12:15:11+00:00",
+ "binance": 1100.4667,
  "binancePrecios": [
-  1100.0,
-  1098.4,
-  1096.35
+  1102.1,
+  1099.8,
+  1099.5
  ],
- "binanceActualizado": "2026-12-28T12:15:12+00:00",
- "bcv": 949.2226,
+ "binanceActualizado": "2026-12-29T12:15:11+00:00",
+ "bcv": 950.0484,
  "fuenteBcv": "ve.dolarapi.com",
- "bcvActualizado": "2026-12-28T12:15:12+00:00",
- "factor": 0.5785,
+ "bcvActualizado": "2026-12-29T12:15:11+00:00",
+ "factor": 0.579163,
  "descuento": 40,
- "actualizado": "2026-12-28T12:15:12+00:00",
+ "actualizado": "2026-12-29T12:15:11+00:00",
  "manual": false,
  "error": null,
  "binanceAnuncios": [
   {
-   "precio": 1100.0,
-   "anunciante": "Wilmarycm",
+   "precio": 1102.1,
+   "anunciante": "P2P-2007803c",
    "promocionado": false
   },
   {
-   "precio": 1098.4,
-   "anunciante": "JesusRozo",
+   "precio": 1099.8,
+   "anunciante": "Cryptomed7",
    "promocionado": false
   },
   {
-   "precio": 1096.35,
-   "anunciante": "JuanDelu",
+   "precio": 1099.5,
+   "anunciante": "贝HarveySpecter贝",
    "promocionado": false
   },
   {
-   "precio": 1096.22,
-   "anunciante": "bigmitchum",
+   "precio": 1099.103,
+   "anunciante": "CriptoseguroAyM",
    "promocionado": false
   },
   {
-   "precio": 1096.202,
-   "anunciante": "angelbitea",
+   "precio": 1099.0,
+   "anunciante": "Justcrip18",
    "promocionado": false
   },
   {
-   "precio": 1096.0,
-   "anunciante": "DJRKO",
+   "precio": 1099.0,
+   "anunciante": "NitroClash",
    "promocionado": false
   },
   {
-   "precio": 1096.0,
-   "anunciante": "famerica",
+   "precio": 1098.8,
+   "anunciante": "AndradeGascon",
    "promocionado": false
   },
   {
-   "precio": 1096.0,
-   "anunciante": "inverck",
+   "precio": 1098.7,
+   "anunciante": "Intercambiosflash",
    "promocionado": false
   }
  ],
- "fecha": "2026-12-28"
+ "fecha": "2026-12-29"
 }
