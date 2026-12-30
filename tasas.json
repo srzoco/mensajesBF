@@ -1,61 +1,61 @@
 {
- "revisado": "2026-12-29T12:15:11+00:00",
- "binance": 1100.4667,
+ "revisado": "2026-12-30T12:15:12+00:00",
+ "binance": 1109.6673,
  "binancePrecios": [
-  1102.1,
-  1099.8,
-  1099.5
+  1120.0,
+  1105.0,
+  1104.002
  ],
- "binanceActualizado": "2026-12-29T12:15:11+00:00",
- "bcv": 950.0484,
+ "binanceActualizado": "2026-12-30T12:15:12+00:00",
+ "bcv": 950.6469,
  "fuenteBcv": "ve.dolarapi.com",
- "bcvActualizado": "2026-12-29T12:15:11+00:00",
- "factor": 0.579163,
- "descuento": 40,
- "actualizado": "2026-12-29T12:15:11+00:00",
+ "bcvActualizado": "2026-12-30T12:15:12+00:00",
+ "factor": 0.583638,
+ "descuento": 39,
+ "actualizado": "2026-12-30T12:15:12+00:00",
  "manual": false,
  "error": null,
  "binanceAnuncios": [
   {
-   "precio": 1102.1,
-   "anunciante": "P2P-2007803c",
+   "precio": 1120.0,
+   "anunciante": "User-761f5",
    "promocionado": false
   },
   {
-   "precio": 1099.8,
-   "anunciante": "Cryptomed7",
+   "precio": 1105.0,
+   "anunciante": "Gatsby_24",
    "promocionado": false
   },
   {
-   "precio": 1099.5,
-   "anunciante": "贝HarveySpecter贝",
+   "precio": 1104.002,
+   "anunciante": "彡ReinaPepiadaCoin彡",
    "promocionado": false
   },
   {
-   "precio": 1099.103,
-   "anunciante": "CriptoseguroAyM",
+   "precio": 1104.0,
+   "anunciante": "LEYENDAOTC",
    "promocionado": false
   },
   {
-   "precio": 1099.0,
-   "anunciante": "Justcrip18",
+   "precio": 1103.512,
+   "anunciante": "ANDRERRO",
    "promocionado": false
   },
   {
-   "precio": 1099.0,
-   "anunciante": "NitroClash",
+   "precio": 1103.5,
+   "anunciante": "GR_SS",
    "promocionado": false
   },
   {
-   "precio": 1098.8,
-   "anunciante": "AndradeGascon",
+   "precio": 1103.16,
+   "anunciante": "Pagos-rapidosQ",
    "promocionado": false
   },
   {
-   "precio": 1098.7,
-   "anunciante": "Intercambiosflash",
+   "precio": 1103.06,
+   "anunciante": "神是我的牧者",
    "promocionado": false
   }
  ],
- "fecha": "2026-12-29"
+ "fecha": "2026-12-30"
 }
