@@ -1,61 +1,61 @@
 {
- "revisado": "2026-12-30T12:15:12+00:00",
- "binance": 1109.6673,
+ "revisado": "2026-12-31T12:15:11+00:00",
+ "binance": 1320.0337,
  "binancePrecios": [
-  1120.0,
-  1105.0,
-  1104.002
+  1700.0,
+  1130.1,
+  1130.001
  ],
- "binanceActualizado": "2026-12-30T12:15:12+00:00",
+ "binanceActualizado": "2026-12-31T12:15:11+00:00",
  "bcv": 950.6469,
  "fuenteBcv": "ve.dolarapi.com",
- "bcvActualizado": "2026-12-30T12:15:12+00:00",
- "factor": 0.583638,
- "descuento": 39,
- "actualizado": "2026-12-30T12:15:12+00:00",
+ "bcvActualizado": "2026-12-31T12:15:11+00:00",
+ "factor": 0.694282,
+ "descuento": 28,
+ "actualizado": "2026-12-31T12:15:11+00:00",
  "manual": false,
  "error": null,
  "binanceAnuncios": [
   {
-   "precio": 1120.0,
+   "precio": 1700.0,
    "anunciante": "User-761f5",
    "promocionado": false
   },
   {
-   "precio": 1105.0,
-   "anunciante": "Gatsby_24",
+   "precio": 1130.1,
+   "anunciante": "yonkoP2p",
    "promocionado": false
   },
   {
-   "precio": 1104.002,
-   "anunciante": "彡ReinaPepiadaCoin彡",
+   "precio": 1130.001,
+   "anunciante": "NexusPremiun",
    "promocionado": false
   },
   {
-   "precio": 1104.0,
-   "anunciante": "LEYENDAOTC",
+   "precio": 1130.0,
+   "anunciante": "PsicoCash",
    "promocionado": false
   },
   {
-   "precio": 1103.512,
-   "anunciante": "ANDRERRO",
+   "precio": 1129.203,
+   "anunciante": "贝HarveySpecter贝",
    "promocionado": false
   },
   {
-   "precio": 1103.5,
-   "anunciante": "GR_SS",
-   "promocionado": false
-  },
-  {
-   "precio": 1103.16,
+   "precio": 1129.103,
    "anunciante": "Pagos-rapidosQ",
    "promocionado": false
   },
   {
-   "precio": 1103.06,
-   "anunciante": "神是我的牧者",
+   "precio": 1128.7,
+   "anunciante": "edduar24",
+   "promocionado": false
+  },
+  {
+   "precio": 1128.103,
+   "anunciante": "贝DonnaPaulsen贝",
    "promocionado": false
   }
  ],
- "fecha": "2026-12-30"
+ "fecha": "2026-12-31"
 }
