@@ -1,61 +1,61 @@
 {
- "revisado": "2026-12-31T12:15:11+00:00",
- "binance": 1320.0337,
+ "revisado": "2027-01-01T12:15:22+00:00",
+ "binance": 1115.8363,
  "binancePrecios": [
-  1700.0,
-  1130.1,
-  1130.001
+  1118.0,
+  1115.009,
+  1114.5
  ],
- "binanceActualizado": "2026-12-31T12:15:11+00:00",
+ "binanceActualizado": "2027-01-01T12:15:22+00:00",
  "bcv": 950.6469,
  "fuenteBcv": "ve.dolarapi.com",
- "bcvActualizado": "2026-12-31T12:15:11+00:00",
- "factor": 0.694282,
- "descuento": 28,
- "actualizado": "2026-12-31T12:15:11+00:00",
+ "bcvActualizado": "2027-01-01T12:15:22+00:00",
+ "factor": 0.586883,
+ "descuento": 39,
+ "actualizado": "2027-01-01T12:15:22+00:00",
  "manual": false,
  "error": null,
  "binanceAnuncios": [
   {
-   "precio": 1700.0,
-   "anunciante": "User-761f5",
+   "precio": 1118.0,
+   "anunciante": "AdolfoManzanita",
    "promocionado": false
   },
   {
-   "precio": 1130.1,
-   "anunciante": "yonkoP2p",
+   "precio": 1115.009,
+   "anunciante": "HYDRA-",
    "promocionado": false
   },
   {
-   "precio": 1130.001,
-   "anunciante": "NexusPremiun",
+   "precio": 1114.5,
+   "anunciante": "Spider-Nova",
    "promocionado": false
   },
   {
-   "precio": 1130.0,
-   "anunciante": "PsicoCash",
+   "precio": 1113.8,
+   "anunciante": "tranfiero-inmediato",
    "promocionado": false
   },
   {
-   "precio": 1129.203,
-   "anunciante": "贝HarveySpecter贝",
+   "precio": 1113.7,
+   "anunciante": "尺-ROMA",
    "promocionado": false
   },
   {
-   "precio": 1129.103,
-   "anunciante": "Pagos-rapidosQ",
+   "precio": 1113.55,
+   "anunciante": "CambiosSegurosLB20",
    "promocionado": false
   },
   {
-   "precio": 1128.7,
-   "anunciante": "edduar24",
+   "precio": 1113.511,
+   "anunciante": "BalduinoIV",
    "promocionado": false
   },
   {
-   "precio": 1128.103,
-   "anunciante": "贝DonnaPaulsen贝",
+   "precio": 1113.5,
+   "anunciante": "JRocastle85",
    "promocionado": false
   }
  ],
- "fecha": "2026-12-31"
+ "fecha": "2027-01-01"
 }
